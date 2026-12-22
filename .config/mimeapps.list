@@ -8,6 +8,11 @@ text/css=org.kde.kate.desktop;
 image/jpeg=org.kde.gwenview.desktop;
 text/x-csrc=org.kde.kate.desktop;
 application/pdf=org.kde.okular.desktop;
+application/zip=org.kde.ark.desktop;com.ultimaker.cura.desktop;
+model/stl=com.orcaslicer.OrcaSlicer.desktop;userapp-fstl-J38HU3.desktop;
+text/markdown=org.kde.kate.desktop;
 
 [Default Applications]
 image/jpeg=org.kde.gwenview.desktop
+application/zip=com.ultimaker.cura.desktop
+model/stl=userapp-fstl-J38HU3.desktop
